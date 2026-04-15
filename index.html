@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Oxylus Real Estate | Premium Properties</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- PRELOADER -->
+  <div id="preloader">
+    <div class="preloader-inner">
+      <div class="preloader-logo">OXYLUS</div>
+      <div class="preloader-line"></div>
+      <div class="preloader-text">Real Estate</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div class="custom-cursor" id="cursor"></div>
+  <div class="cursor-follower" id="cursor-follower"></div>
+
+  <!-- NAVIGATION -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">
+      <div class="logo-wordmark"><span class="logo-ox">OX</span><span class="logo-ylus">YLUS</span></div>
+      <span class="logo-sub">REAL ESTATE</span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#process">Process</a></li>
+      <li><a href="#testimonials">Testimonials</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <a href="#contact" class="nav-cta">Get Consultation</a>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu" id="mobileMenu">
+    <ul>
+      <li><a href="#home" onclick="closeMobile()">Home</a></li>
+      <li><a href="#about" onclick="closeMobile()">About</a></li>
+      <li><a href="#services" onclick="closeMobile()">Services</a></li>
+      <li><a href="#properties" onclick="closeMobile()">Properties</a></li>
+      <li><a href="#process" onclick="closeMobile()">Process</a></li>
+      <li><a href="#testimonials" onclick="closeMobile()">Testimonials</a></li>
+      <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-bg">
+      <div class="hero-grid"></div>
+      <div class="hero-orb hero-orb-1"></div>
+      <div class="hero-orb hero-orb-2"></div>
+      <div class="hero-orb hero-orb-3"></div>
+      <div class="floating-particles" id="particles"></div>
+    </div>
+    <div class="hero-content">
+      <div class="hero-badge reveal-up">
+        <span class="badge-dot"></span>
+        Premium Industrial Real Estate Agency
+      </div>
+      <h1 class="hero-title reveal-up">
+        <span class="title-line">Elevating</span>
+        <span class="title-line italic">Real Estate</span>
+        <span class="title-line">Excellence</span>
+      </h1>
+      <p class="hero-desc reveal-up">
+        Tiruchirappalli's most trusted real estate partner — from property discovery to deed registration, we handle every detail with precision and care.
+      </p>
+      <div class="hero-actions reveal-up">
+        <a href="#properties" class="btn-gold">Explore Properties</a>
+        <a href="#about" class="btn-outline">Discover More</a>
+      </div>
+      <div class="hero-stats reveal-up">
+        <div class="stat">
+          <span class="stat-num" data-target="500">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Properties Sold</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="15">0</span><span class="stat-suffix">+</span>
+          <span class="stat-label">Years Experience</span>
+        </div>
+        <div class="stat-divider"></div>
+        <div class="stat">
+          <span class="stat-num" data-target="100">0</span><span class="stat-suffix">%</span>
+          <span class="stat-label">Client Satisfaction</span>
+        </div>
+      </div>
+    </div>
+    <div class="hero-3d-card">
+      <div class="card-3d" id="heroCard">
+        <div class="card-inner">
+          <div class="card-badge">Featured Property</div>
+          <div class="card-img">
+            <img src="images/hero-card.jpg" alt="Featured Property" />
+          </div>
+          <div class="card-content">
+            <div class="card-tag">Industrial Complex</div>
+            <div class="card-title">Premium Commercial Hub</div>
+            <div class="card-location">📍 Tiruchirappalli, TN</div>
+            <div class="card-price">₹ 2.5 Cr onwards</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-indicator">
+      <div class="scroll-wheel"></div>
+      <span>Scroll to Explore</span>
+    </div>
+  </section>
+
+  <!-- MARQUEE STRIP -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Industrial Properties</span><span class="sep">✦</span>
+      <span>Commercial Spaces</span><span class="sep">✦</span>
+      <span>Legal Documentation</span><span class="sep">✦</span>
+      <span>Deed Registration</span><span class="sep">✦</span>
+      <span>Property Verification</span><span class="sep">✦</span>
+      <span>Premium Locations</span><span class="sep">✦</span>
+      <span>Industrial Properties</span><span class="sep">✦</span>
+      <span>Commercial Spaces</span><span class="sep">✦</span>
+      <span>Legal Documentation</span><span class="sep">✦</span>
+      <span>Deed Registration</span><span class="sep">✦</span>
+      <span>Property Verification</span><span class="sep">✦</span>
+      <span>Premium Locations</span><span class="sep">✦</span>
+    </div>
+  </div>
+
+  <!-- ABOUT SECTION -->
+  <section id="about" class="about-section">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-visual">
+          <div class="about-img-frame">
+            <div class="about-img-main">
+              <img src="images/about-building.jpg" alt="Oxylus Real Estate Office Building" />
+            </div>
+            <div class="about-badge-card">
+              <div class="abc-icon">🏆</div>
+              <div class="abc-text">
+                <strong>5.0 Rating</strong>
+                <span>Tiruchirappalli's Best</span>
+              </div>
+            </div>
+            <div class="about-exp-card">
+              <span class="exp-num">15+</span>
+              <span class="exp-text">Years of Excellence</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-content">
+          <div class="section-label reveal-up">About Oxylus</div>
+          <h2 class="section-title reveal-up">
+            Tiruchirappalli's Most <em>Trusted</em> Real Estate Partner
+          </h2>
+          <div class="gold-divider reveal-up"></div>
+          <p class="about-text reveal-up">
+            Oxylus Real Estate Private Limited stands as Tiruchirappalli's premier industrial and commercial property agency. We combine deep local market knowledge with an unwavering commitment to client satisfaction.
+          </p>
+          <p class="about-text reveal-up">
+            From the moment you begin your property search to the final handover of your deed, our expert team manages every legal, documentation, and registration requirement — giving you a completely seamless experience.
+          </p>
+          <div class="about-features reveal-up">
+            <div class="feature-item">
+              <div class="feature-icon">⚖️</div>
+              <div class="feature-text">
+                <strong>Complete Legal Support</strong>
+                <span>Full documentation & registration</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🤝</div>
+              <div class="feature-text">
+                <strong>Tailored Property Selection</strong>
+                <span>Properties matched to your needs</span>
+              </div>
+            </div>
+            <div class="feature-item">
+              <div class="feature-icon">🏛️</div>
+              <div class="feature-text">
+                <strong>Deed Registration</strong>
+                <span>End-to-end registration service</span>
+              </div>
+            </div>
+          </div>
+          <a href="#contact" class="btn-gold reveal-up">Work With Us</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES SECTION -->
+  <section id="services" class="services-section">
+    <div class="services-bg-pattern"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Our Services</div>
+        <h2 class="section-title reveal-up">Everything You Need,<br><em>Under One Roof</em></h2>
+        <div class="gold-divider reveal-up"></div>
+      </div>
+      <div class="services-grid">
+        <div class="service-card reveal-up" data-delay="0">
+          <div class="sc-number">01</div>
+          <div class="sc-icon">🏭</div>
+          <h3 class="sc-title">Industrial Property</h3>
+          <p class="sc-desc">Specialized in sourcing and selling premium industrial plots, warehouses, factories and manufacturing units in Tiruchirappalli.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="100">
+          <div class="sc-number">02</div>
+          <div class="sc-icon">🏢</div>
+          <h3 class="sc-title">Commercial Spaces</h3>
+          <p class="sc-desc">Prime commercial real estate including offices, showrooms, and business parks carefully selected based on your requirements.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="200">
+          <div class="sc-number">03</div>
+          <div class="sc-icon">📋</div>
+          <h3 class="sc-title">Legal Documentation</h3>
+          <p class="sc-desc">Complete legal support from title verification, encumbrance certificates to sale deed preparation — we handle it all.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="300">
+          <div class="sc-number">04</div>
+          <div class="sc-icon">📝</div>
+          <h3 class="sc-title">Deed Registration</h3>
+          <p class="sc-desc">Full support through the entire deed registration process at the Sub-Registrar office, ensuring hassle-free ownership transfer.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="400">
+          <div class="sc-number">05</div>
+          <div class="sc-icon">🔍</div>
+          <h3 class="sc-title">Property Verification</h3>
+          <p class="sc-desc">Thorough verification of property documents, land records, and legal history to protect your investment.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+        <div class="service-card reveal-up" data-delay="500">
+          <div class="sc-number">06</div>
+          <div class="sc-icon">💼</div>
+          <h3 class="sc-title">Investment Advisory</h3>
+          <p class="sc-desc">Expert guidance on real estate investment strategies, market trends, and property valuation for maximum returns.</p>
+          <div class="sc-arrow">→</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROPERTIES SECTION -->
+  <section id="properties" class="properties-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Our Portfolio</div>
+        <h2 class="section-title reveal-up">Featured <em>Properties</em></h2>
+        <div class="gold-divider reveal-up"></div>
+      </div>
+      <div class="prop-filters reveal-up">
+        <button class="pf-btn active" data-filter="all">All</button>
+        <button class="pf-btn" data-filter="industrial">Industrial</button>
+        <button class="pf-btn" data-filter="commercial">Commercial</button>
+        <button class="pf-btn" data-filter="land">Land</button>
+      </div>
+      <div class="properties-grid">
+        <div class="prop-card reveal-up" data-category="industrial">
+          <div class="prop-img">
+            <div class="prop-img-placeholder industrial">
+              <img src="images/prop-1.jpg" alt="Industrial Warehouse" />
+            </div>
+            <div class="prop-badge">Industrial</div>
+            <div class="prop-overlay">
+              <a href="#contact" class="prop-cta">Inquire Now</a>
+            </div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 SIPCOT, Tiruchirappalli</div>
+            <h3 class="prop-name">Premium Industrial Warehouse</h3>
+            <div class="prop-meta">
+              <span>📐 25,000 sq.ft</span>
+              <span>🔑 Ready to Move</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">₹ 3.8 Cr</div>
+              <a href="#contact" class="prop-btn">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="prop-card reveal-up" data-category="commercial">
+          <div class="prop-img">
+            <div class="prop-img-placeholder commercial">
+              <img src="images/prop-2.jpg" alt="Commercial Office Complex" />
+            </div>
+            <div class="prop-badge">Commercial</div>
+            <div class="prop-overlay">
+              <a href="#contact" class="prop-cta">Inquire Now</a>
+            </div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Ariyamangalam, Trichy</div>
+            <h3 class="prop-name">Commercial Office Complex</h3>
+            <div class="prop-meta">
+              <span>📐 8,500 sq.ft</span>
+              <span>🔑 Immediate Possession</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">₹ 1.2 Cr</div>
+              <a href="#contact" class="prop-btn">View Details</a>
+            </div>
+          </div>
+        </div>
+        <div class="prop-card reveal-up" data-category="land">
+          <div class="prop-img">
+            <div class="prop-img-placeholder land">
+              <img src="images/prop-3.jpg" alt="Industrial Land Parcel" />
+            </div>
+            <div class="prop-badge">Land</div>
+            <div class="prop-overlay">
+              <a href="#contact" class="prop-cta">Inquire Now</a>
+            </div>
+          </div>
+          <div class="prop-info">
+            <div class="prop-location">📍 Panjappur, Tiruchirappalli</div>
+            <h3 class="prop-name">Industrial Land Parcel</h3>
+            <div class="prop-meta">
+              <span>📐 2.5 Acres</span>
+              <span>🔑 DTCP Approved</span>
+            </div>
+            <div class="prop-footer">
+              <div class="prop-price">₹ 75 L/Acre</div>
+              <a href="#contact" class="prop-btn">View Details</a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="prop-more reveal-up">
+        <a href="#contact" class="btn-outline">View All Properties</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY CHOOSE US -->
+  <section class="why-section">
+    <div class="why-bg"></div>
+    <div class="container">
+      <div class="why-grid">
+        <div class="why-content">
+          <div class="section-label reveal-up">Why Oxylus</div>
+          <h2 class="section-title reveal-up">The Oxylus<br><em>Advantage</em></h2>
+          <div class="gold-divider reveal-up"></div>
+          <p class="why-text reveal-up">We don't just find you a property — we secure your investment, protect your interests, and ensure every transaction is legally sound and seamlessly executed.</p>
+          <div class="why-list reveal-up">
+            <div class="wl-item">
+              <div class="wl-check">✓</div>
+              <span>Curated properties matching exact client requirements</span>
+            </div>
+            <div class="wl-item">
+              <div class="wl-check">✓</div>
+              <span>End-to-end legal documentation support</span>
+            </div>
+            <div class="wl-item">
+              <div class="wl-check">✓</div>
+              <span>Complete deed registration service</span>
+            </div>
+            <div class="wl-item">
+              <div class="wl-check">✓</div>
+              <span>Kind, professional and responsive team</span>
+            </div>
+            <div class="wl-item">
+              <div class="wl-check">✓</div>
+              <span>5.0 ★ Google rating — trusted by all clients</span>
+            </div>
+          </div>
+        </div>
+        <div class="why-cards">
+          <div class="why-card wc-1 reveal-up">
+            <div class="wc-icon">🎯</div>
+            <h4>Precision Matching</h4>
+            <p>We identify properties that perfectly align with your business needs and budget parameters.</p>
+          </div>
+          <div class="why-card wc-2 reveal-up">
+            <div class="wc-icon">🔐</div>
+            <h4>Legal Security</h4>
+            <p>Every transaction is backed by thorough legal verification and documentation.</p>
+          </div>
+          <div class="why-card wc-3 reveal-up">
+            <div class="wc-icon">⚡</div>
+            <h4>Fast Execution</h4>
+            <p>Streamlined processes that minimize delays from search to deed handover.</p>
+          </div>
+          <div class="why-card wc-4 reveal-up">
+            <div class="wc-icon">🌟</div>
+            <h4>Premium Service</h4>
+            <p>White-glove service that treats every client with utmost care and attention.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROCESS SECTION -->
+  <section id="process" class="process-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Our Process</div>
+        <h2 class="section-title reveal-up">From Search to <em>Ownership</em></h2>
+        <div class="gold-divider reveal-up"></div>
+      </div>
+      <div class="process-timeline">
+        <div class="process-step reveal-up">
+          <div class="ps-num">01</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">💬</div>
+            <h3>Initial Consultation</h3>
+            <p>We understand your requirements, budget, location preference and business objectives in detail.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <div class="ps-num">02</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">🔍</div>
+            <h3>Property Search</h3>
+            <p>Our team curates a shortlist of properties that match your exact specifications and budget.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <div class="ps-num">03</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">🏠</div>
+            <h3>Site Visits</h3>
+            <p>Personalized site visits with detailed walkthroughs and honest assessments of each property.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <div class="ps-num">04</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">📋</div>
+            <h3>Legal Verification</h3>
+            <p>Comprehensive title verification, document checking and encumbrance certificate review.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <div class="ps-num">05</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">📝</div>
+            <h3>Documentation</h3>
+            <p>Complete sale deed preparation, agreement documentation and all related paperwork handled.</p>
+          </div>
+        </div>
+        <div class="process-step reveal-up">
+          <div class="ps-num">06</div>
+          <div class="ps-connector"></div>
+          <div class="ps-content">
+            <div class="ps-icon">🎉</div>
+            <h3>Deed Handover</h3>
+            <p>Registration at the Sub-Registrar office and final deed handover — you're now an owner!</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials" class="testimonials-section">
+    <div class="test-bg"></div>
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Testimonials</div>
+        <h2 class="section-title reveal-up">What Our <em>Clients Say</em></h2>
+        <div class="gold-divider reveal-up"></div>
+      </div>
+      <div class="testimonials-grid">
+        <div class="test-card reveal-up">
+          <div class="test-quote">"</div>
+          <p class="test-text">Most trust company. They handled everything professionally and with complete transparency. Highly recommend Oxylus for any real estate needs in Trichy.</p>
+          <div class="test-author">
+            <div class="test-avatar">SM</div>
+            <div class="test-info">
+              <strong>Selvam MSR</strong>
+              <span>Property Buyer, Tiruchirappalli</span>
+            </div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="test-card featured-test reveal-up">
+          <div class="test-quote">"</div>
+          <p class="test-text">They select and take the properties according to the needs of the customers. From legal work to document work, to deed registration and handover — everything was completed perfectly. Very kind owner and staff!</p>
+          <div class="test-author">
+            <div class="test-avatar">TK</div>
+            <div class="test-info">
+              <strong>Thilipkumar K</strong>
+              <span>Local Guide · Commercial Property Buyer</span>
+            </div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+        <div class="test-card reveal-up">
+          <div class="test-quote">"</div>
+          <p class="test-text">The team at Oxylus made the entire property buying process effortless. Their knowledge of the local market and legal processes is exceptional. True professionals!</p>
+          <div class="test-author">
+            <div class="test-avatar">RK</div>
+            <div class="test-info">
+              <strong>Rajesh Kumar</strong>
+              <span>Industrial Land Buyer</span>
+            </div>
+            <div class="test-stars">★★★★★</div>
+          </div>
+        </div>
+      </div>
+      <div class="rating-showcase reveal-up">
+        <div class="rs-google">
+          <div class="rs-logo">
+            <span class="g-blue">G</span><span class="g-red">o</span><span class="g-yellow">o</span><span class="g-blue">g</span><span class="g-green">l</span><span class="g-red">e</span>
+          </div>
+          <div class="rs-score">5.0</div>
+          <div class="rs-stars">★★★★★</div>
+          <div class="rs-count">Based on 2 Reviews</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact-section">
+    <div class="container">
+      <div class="section-header">
+        <div class="section-label reveal-up">Get In Touch</div>
+        <h2 class="section-title reveal-up">Start Your <em>Journey</em> Today</h2>
+        <div class="gold-divider reveal-up"></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-info reveal-up">
+          <h3 class="ci-title">Let's Find Your Perfect Property</h3>
+          <p class="ci-text">Our experts are ready to help you find the ideal industrial or commercial property in Tiruchirappalli. Reach out and let us begin your property journey.</p>
+          <div class="ci-items">
+            <div class="ci-item">
+              <div class="ci-icon">📍</div>
+              <div class="ci-detail">
+                <strong>Office Address</strong>
+                <span>238/2, Arul Complex, VOC Street,<br>Oil Mill Rd, Thiruvalluvar Nagar,<br>Ariyamangalam, Tiruchirappalli — 620010</span>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon">📞</div>
+              <div class="ci-detail">
+                <strong>Phone Number</strong>
+                <a href="tel:+919884400861">+91 98844 00861</a>
+              </div>
+            </div>
+            <div class="ci-item">
+              <div class="ci-icon">🕐</div>
+              <div class="ci-detail">
+                <strong>Office Hours</strong>
+                <span>Monday – Saturday<br>9:00 AM – 5:30 PM</span>
+              </div>
+            </div>
+          </div>
+          <div class="ci-social">
+            <a href="#" class="social-btn">📘 Facebook</a>
+            <a href="#" class="social-btn">📸 Instagram</a>
+            <a href="tel:+919884400861" class="social-btn">📱 WhatsApp</a>
+          </div>
+        </div>
+        <div class="contact-form-wrap reveal-up">
+          <form class="contact-form" id="contactForm">
+            <div class="form-group">
+              <label>Full Name</label>
+              <input type="text" placeholder="Your full name" required />
+            </div>
+            <div class="form-group">
+              <label>Phone Number</label>
+              <input type="tel" placeholder="+91 XXXXX XXXXX" required />
+            </div>
+            <div class="form-group">
+              <label>Email Address</label>
+              <input type="email" placeholder="your@email.com" />
+            </div>
+            <div class="form-group">
+              <label>Property Type</label>
+              <select>
+                <option value="">Select property type</option>
+                <option>Industrial Property</option>
+                <option>Commercial Space</option>
+                <option>Land / Plot</option>
+                <option>Warehouse</option>
+                <option>Other</option>
+              </select>
+            </div>
+            <div class="form-group full">
+              <label>Message</label>
+              <textarea placeholder="Tell us about your property requirements, budget, and preferred location..." rows="4"></textarea>
+            </div>
+            <button type="submit" class="btn-gold form-submit">Send Inquiry →</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAP SECTION -->
+  <section class="map-section">
+    <div class="map-overlay">
+      <div class="map-card">
+        <h3>Find Us Here</h3>
+        <p>238/2, Arul Complex, VOC Street<br>Ariyamangalam, Tiruchirappalli 620010</p>
+        <a href="https://www.google.com/maps/place/OXYLUS+REAL+ESTATE+PRIVATE+LIMITED/@10.8286,78.7285,17z" target="_blank" class="btn-gold">Open in Maps →</a>
+      </div>
+    </div>
+    <div class="map-embed">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3918.5!2d78.7285!3d10.8286!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3baaf5b0e2bb4f3b%3A0x5e1c3d8e9f7a2b1d!2sOXYLUS%20REAL%20ESTATE%20PRIVATE%20LIMITED!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+        width="100%"
+        height="100%"
+        style="border:0; filter: invert(90%) hue-rotate(180deg) saturate(1.2) brightness(0.85);"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Oxylus Real Estate Location">
+      </iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-brand">
+            <div class="footer-logo">
+              <span class="logo-ox">OX</span><span class="logo-ylus">YLUS</span>
+            </div>
+            <div class="footer-logo-sub">REAL ESTATE PRIVATE LIMITED</div>
+            <p class="footer-tagline">Tiruchirappalli's most trusted industrial and commercial real estate partner — delivering excellence in every transaction.</p>
+            <div class="footer-rating">
+              <span>⭐⭐⭐⭐⭐</span>
+              <span>5.0 Google Rating</span>
+            </div>
+          </div>
+          <div class="footer-col">
+            <h4>Quick Links</h4>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#services">Services</a></li>
+              <li><a href="#properties">Properties</a></li>
+              <li><a href="#process">Our Process</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Services</h4>
+            <ul>
+              <li><a href="#">Industrial Property</a></li>
+              <li><a href="#">Commercial Spaces</a></li>
+              <li><a href="#">Legal Documentation</a></li>
+              <li><a href="#">Deed Registration</a></li>
+              <li><a href="#">Property Verification</a></li>
+              <li><a href="#">Investment Advisory</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h4>Contact</h4>
+            <div class="footer-contact">
+              <p>238/2, Arul Complex, VOC Street<br>Ariyamangalam, Tiruchirappalli 620010</p>
+              <a href="tel:+919884400861">+91 98844 00861</a>
+              <p>Mon – Sat: 9:00 AM – 5:30 PM</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container">
+        <p>© 2025 Oxylus Real Estate Private Limited. All Rights Reserved.</p>
+        <p>Designed with ❤️ for excellence</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button class="back-to-top" id="backToTop">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
